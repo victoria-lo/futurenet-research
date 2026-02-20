@@ -60,6 +60,9 @@ export default function Home() {
                 <Link className={styles.ctaButton} href="/content-assessment">
                   Content Assessment Framework
                 </Link>
+                <Link className={styles.ctaButton} href="/community-reviews">
+                  Community Reviews
+                </Link>
               </div>
             </div>
           </div>

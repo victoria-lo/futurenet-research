@@ -1,0 +1,361 @@
+.page {
+  min-height: 100vh;
+  background: #f7f3ea;
+  color: #1a1a1a;
+}
+
+/* Hero Section */
+.hero {
+  padding: 80px 20px 60px;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0.02));
+  text-align: center;
+}
+
+.heroContent {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  letter-spacing: 0.01em;
+}
+
+.subtitle {
+  font-size: clamp(18px, 2.5vw, 24px);
+  line-height: 1.5;
+  margin: 0 0 24px 0;
+  color: rgba(26, 26, 26, 0.8);
+}
+
+.backLink {
+  display: inline-block;
+  margin-top: 12px;
+  color: rgba(26, 26, 26, 0.7);
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 160ms ease;
+}
+
+.backLink:hover {
+  color: rgba(26, 26, 26, 1);
+  text-decoration: underline;
+}
+
+/* Section Styles */
+.section {
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+
+.sectionSubtitle {
+  font-size: clamp(20px, 3vw, 28px);
+  font-weight: 400;
+  margin: 0 0 32px 0;
+  text-align: center;
+  color: rgba(26, 26, 26, 0.85);
+}
+
+/* Age Input */
+.ageForm {
+  max-width: 500px;
+  margin: 0 auto 60px;
+}
+
+.ageInputGroup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.ageInput {
+  font-family: inherit;
+  font-size: 20px;
+  padding: 14px 20px;
+  border: 3px solid rgba(26, 26, 26, 0.25);
+  background: white;
+  color: #1a1a1a;
+  width: 200px;
+  transition: border-color 160ms ease;
+  outline: none;
+}
+
+.ageInput:focus {
+  border-color: rgba(26, 26, 26, 0.6);
+}
+
+.ageInput::placeholder {
+  color: rgba(26, 26, 26, 0.4);
+}
+
+.ageLabel {
+  font-size: 20px;
+  color: rgba(26, 26, 26, 0.7);
+}
+
+/* Results Section */
+.resultsSection {
+  margin-top: 40px;
+}
+
+.resultsTitle {
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 600;
+  margin: 0 0 32px 0;
+  text-align: center;
+}
+
+.noResults {
+  text-align: center;
+  font-size: 18px;
+  color: rgba(26, 26, 26, 0.6);
+  padding: 40px 20px;
+}
+
+/* Website Grid */
+.websiteGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.websiteCard {
+  background: white;
+  border: 3px solid rgba(26, 26, 26, 0.15);
+  padding: 24px;
+  transition: border-color 200ms ease, transform 200ms ease;
+}
+
+.websiteCard:hover {
+  border-color: rgba(26, 26, 26, 0.35);
+  transform: translateY(-2px);
+}
+
+.websiteName {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.websiteUrl {
+  font-size: 14px;
+  color: rgba(26, 26, 26, 0.6);
+  margin: 0 0 12px 0;
+  word-break: break-all;
+}
+
+.websiteDescription {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0 0 12px 0;
+  color: rgba(26, 26, 26, 0.8);
+}
+
+.websiteAge {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(26, 26, 26, 0.7);
+  margin: 0 0 16px 0;
+}
+
+.rateButton {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 20px;
+  border: 3px solid rgba(26, 26, 26, 0.65);
+  background: rgba(247, 243, 234, 0.2);
+  color: #1a1a1a;
+  cursor: pointer;
+  width: 100%;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.rateButton:hover {
+  background: rgba(26, 26, 26, 0.04);
+  border-color: rgba(26, 26, 26, 0.85);
+}
+
+.rateButton:focus-visible {
+  outline: 2px solid rgba(26, 26, 26, 0.6);
+  outline-offset: 3px;
+}
+
+/* Rating Interface */
+.backButton {
+  font-family: inherit;
+  font-size: 16px;
+  padding: 10px 16px;
+  border: 2px solid rgba(26, 26, 26, 0.4);
+  background: white;
+  color: #1a1a1a;
+  cursor: pointer;
+  margin-bottom: 32px;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.backButton:hover {
+  background: rgba(26, 26, 26, 0.04);
+  border-color: rgba(26, 26, 26, 0.6);
+}
+
+.ratingTitle {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.ratingUrl {
+  font-size: 18px;
+  color: rgba(26, 26, 26, 0.6);
+  margin: 0 0 40px 0;
+}
+
+/* Criteria Blocks */
+.criteriaContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.criterionBlock {
+  background: white;
+  border: 3px solid rgba(26, 26, 26, 0.15);
+  padding: 24px;
+}
+
+.criterionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.criterionLabel {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.criterionValue {
+  font-size: 18px;
+  font-weight: 600;
+  color: rgba(26, 26, 26, 0.7);
+}
+
+/* Star Rating Styles */
+.ratingContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.starRating {
+  display: flex;
+  gap: 4px;
+}
+
+.star {
+  font-family: inherit;
+  font-size: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: transform 160ms ease, color 160ms ease;
+  color: rgba(26, 26, 26, 0.2);
+}
+
+.star:hover {
+  transform: scale(1.15);
+}
+
+.star:active {
+  transform: scale(1.05);
+}
+
+.starEmpty {
+  color: rgba(26, 26, 26, 0.2);
+}
+
+.starFilled {
+  color: #FFB800;
+}
+
+.star:focus-visible {
+  outline: 2px solid rgba(26, 26, 26, 0.6);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Submit Button */
+.submitButton {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 16px 32px;
+  border: 3px solid rgba(26, 26, 26, 0.65);
+  background: rgba(247, 243, 234, 0.2);
+  color: #1a1a1a;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+  min-width: 240px;
+  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.submitButton:hover {
+  background: rgba(26, 26, 26, 0.04);
+  border-color: rgba(26, 26, 26, 0.85);
+  transform: translateY(-1px);
+}
+
+.submitButton:focus-visible {
+  outline: 2px solid rgba(26, 26, 26, 0.6);
+  outline-offset: 3px;
+}
+
+.submitButton:active {
+  transform: translateY(0);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .criteriaContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .websiteGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .criterionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .star {
+    font-size: 36px;
+  }
+}
